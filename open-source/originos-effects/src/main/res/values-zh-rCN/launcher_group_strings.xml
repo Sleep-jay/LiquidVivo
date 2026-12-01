@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hiboard_scene_blur">负一屏背景模糊</string>
+    <string name="hiboard_scene_blur_summary">调节负一屏后方的整屏背景；0% 关闭模糊，100% 保持系统强度。独立于搜索栏与卡片模糊，拖动即时保存。</string>
+    <string name="hiboard_scope_enable">启用负一屏适配</string>
+    <string name="hiboard_scope_required">负一屏尚未加入模块作用域，添加后搜索栏和卡片效果才能生效。</string>
+    <string name="hiboard_scope_added">已添加负一屏，请重载模块或重新启动负一屏后生效。</string>
+    <string name="launcher_group_home">文件夹、Dock 与桌面搜索</string>
+    <string name="launcher_group_long_press">长按菜单</string>
+    <string name="launcher_group_widgets">桌面小组件</string>
+    <string name="launcher_group_uninstall">卸载确认弹窗</string>
+    <string name="launcher_group_hiboard_search">负一屏搜索栏</string>
+    <string name="launcher_group_hiboard_cards">负一屏卡片</string>
+    <string name="launcher_group_recents">最近任务</string>
+</resources>

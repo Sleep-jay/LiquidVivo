@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_menu_tint">长按卡片底色浓度</string>
+    <string name="launcher_menu_transparency">长按卡片背景透明度</string>
+    <string name="launcher_widget_tint">桌面小组件底色浓度</string>
+    <string name="launcher_widget_transparency">桌面小组件背景透明度</string>
+    <string name="launcher_glass_body_tint_summary">调节玻璃底色的浓淡，100% 为原有底色浓度。</string>
+    <string name="launcher_glass_body_transparency_summary">数值越高，越多背景直接透出。玻璃边缘和卡片内容保持原有透明度。</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="clock_widget_glass_title">锁屏小组件</string>
+    <string name="clock_widget_master">锁屏小组件玻璃开关</string>
+    <string name="clock_widget_master_summary">控制锁屏小组件玻璃效果。</string>
+    <string name="clock_widget_clock">锁屏时钟液态玻璃</string>
+    <string name="clock_widget_clock_summary">数字折射与高光随锁屏总开关启用；息屏显示及未识别布局保留原生。</string>
+    <string name="clock_widget_clock_transparency">时钟透明度</string>
+    <string name="clock_widget_transparency_summary">只调背景本体的磨砂与染色；越高越通透，边缘折射和高光保持强度（0–90%）。</string>
+    <string name="clock_widget_widget_transparency">锁屏小组件透明度</string>
+    <string name="clock_widget_widget_transparency_summary">只调背景磨砂与染色，边缘折射和高光保持强度；图标、进度环和文字保持原生（0–90%）。</string>
+    <string name="clock_widget_widgets">锁屏小组件液态玻璃</string>
+    <string name="lock_widget_bright_color">亮背景下的前景颜色</string>
+    <string name="lock_widget_dark_color">暗背景下的前景颜色</string>
+</resources>

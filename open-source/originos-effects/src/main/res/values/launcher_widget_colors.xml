@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_widget_bright_color">Widget foreground on light backgrounds</string>
+    <string name="launcher_widget_dark_color">Widget foreground on dark backgrounds</string>
+    <string name="launcher_widget_color_value">Current color: #%1$06X</string>
+    <string name="launcher_widget_color_reset">Restore default color</string>
+    <string name="launcher_widget_auto_invert">Widget auto inversion</string>
+    <string name="launcher_widget_auto_invert_summary">On uses black or white. Off uses your custom colors for light and dark backgrounds.</string>
+    <string name="launcher_widget_foreground_threshold">Widget foreground threshold</string>
+    <string name="launcher_widget_foreground_threshold_summary">Higher values favor the light-background color. Default: 50%.</string>
+</resources>

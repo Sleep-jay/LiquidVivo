@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blur_card_unified_title">統一調節卡片玻璃模糊</string>
+    <string name="blur_card_unified_summary">獨立於整體背景模糊，關閉後可分別調節通知中心和控制中心的卡片玻璃。</string>
+    <string name="blur_card_shared_title">通知中心 / 控制中心卡片玻璃模糊</string>
+    <string name="blur_card_notification_title">通知中心卡片玻璃模糊</string>
+    <string name="blur_card_control_title">控制中心卡片玻璃模糊</string>
+</resources>

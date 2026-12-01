@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_transparency">Bar transparency</string>
+    <string name="gallery_transparency_summary" formatted="false">0% adds a solid tint; 100% removes the tint. Icons and the selected droplet stay visible. Applied on release.</string>
+    <string name="gallery_blur">Background blur</string>
+    <string name="gallery_blur_summary">0 dp keeps the background sharp. Adjust independently of transparency; applied on release.</string>
+    <string name="gallery_percent_value">%1$s · %2$d%%</string>
+    <string name="gallery_dp_value">%1$s · %2$d dp</string>
+    <string name="gallery_material_save_failed">Could not save the glass appearance. Check the framework connection.</string>
+    <string name="gallery_restart">Restart Albums</string>
+    <string name="gallery_restarting">Restarting Albums…</string>
+    <string name="gallery_restart_opened">The previous Albums process has exited and Albums was opened. Module loading has not been verified.</string>
+    <string name="gallery_restart_no_permission">Albums could not be stopped. Its restart listener is unavailable and root access was not obtained.</string>
+    <string name="gallery_restart_unconfirmed">Albums did not confirm exit before the timeout. Restart was not completed.</string>
+    <string name="gallery_restart_open_failed">Albums stopped, but could not be opened again.</string>
+    <string name="system_apps_title">System apps</string>
+    <string name="gallery_liquid_bar_title">Albums liquid navigation</string>
+    <string name="gallery_scope_needed">Enable the Albums scope in the framework to load the liquid navigation.</string>
+    <string name="gallery_scope_ready">Albums scope enabled. Close Albums completely and reopen it to load the current module.</string>
+    <string name="gallery_open">Open Albums</string>
+    <string name="gallery_app_name">Albums</string>
+    <string name="gallery_app_feature">Floating liquid glass navigation for Photos, Albums, Recommended and Search</string>
+    <string name="gallery_vertical_offset">Bar height above the bottom</string>
+    <string name="gallery_vertical_offset_summary">0 dp keeps the default position. Increase to move the bar up, decrease to move it down. Does not change the bar thickness; applied on release.</string>
+</resources>

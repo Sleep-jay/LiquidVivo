@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blur_backdrop_unified_title">统一调节背景模糊</string>
+    <string name="blur_backdrop_unified_summary">开启后统一调节通知中心和控制中心，关闭后可分别调节。</string>
+    <string name="blur_notification_backdrop_title">通知中心背景模糊</string>
+    <string name="blur_control_backdrop_title">控制中心背景模糊</string>
+</resources>

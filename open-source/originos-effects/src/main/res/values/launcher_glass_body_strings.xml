@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_menu_tint">Long-press card tint strength</string>
+    <string name="launcher_menu_transparency">Long-press card backdrop transparency</string>
+    <string name="launcher_widget_tint">Home widget tint strength</string>
+    <string name="launcher_widget_transparency">Home widget backdrop transparency</string>
+    <string name="launcher_glass_body_tint_summary">Controls the strength of the glass tint. 100% matches the original tint.</string>
+    <string name="launcher_glass_body_transparency_summary">Higher values show more of the backdrop directly. The glass rim and card content keep their opacity.</string>
+</resources>

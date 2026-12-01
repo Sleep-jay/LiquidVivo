@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_hiboard_search_summary">Only the Minus One screen search bar. Keep search and scan actions. Independent of Home search.</string>
+    <string name="hiboard_glass_search">Minus One search liquid glass</string>
+    <string name="hiboard_glass_cards">Minus One card liquid glass</string>
+    <string name="hiboard_glass_cards_summary">Includes recommendation cards and newly added widgets. Keep text and icons. Independent of Home widgets.</string>
+    <string name="hiboard_search_blur">Minus One search blur</string>
+    <string name="hiboard_cards_blur">Minus One card blur</string>
+    <string name="hiboard_blur_summary">0 px keeps clear liquid refraction; increase for frosting. Saves and applies while dragging. Independent of other launcher blur controls.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_glass_uninstall">Uninstall confirmation liquid glass</string>
+    <string name="launcher_blur_widget">Widget background blur</string>
+    <string name="launcher_blur_widget_summary">Only widget backgrounds, including long-press dragging. 0 px keeps clear liquid refraction; increase for frosting. Saves and applies while dragging the slider.</string>
+    <string name="launcher_blur_uninstall">Uninstall confirmation blur</string>
+    <string name="launcher_blur_uninstall_summary">Only the launcher uninstall confirmation card. 0 px keeps clear liquid refraction; increase for frosting. Independent of widgets and long-press menus.</string>
+</resources>

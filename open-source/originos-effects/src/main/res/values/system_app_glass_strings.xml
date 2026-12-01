@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filemanager_app_name">File Manager</string>
+    <string name="contacts_app_name">Phone and Contacts</string>
+    <string name="system_app_glass_feature">Floating liquid glass navigation with theme colours and adjustable position</string>
+    <string name="system_app_glass_title">%1$s liquid navigation</string>
+    <string name="system_app_glass_scope_ready">%1$s scope enabled. Fully close and reopen the app to load the current module.</string>
+    <string name="system_app_glass_scope_needed">Enable the %1$s scope in the framework to load liquid navigation.</string>
+    <string name="system_app_glass_open">Open %1$s</string>
+    <string name="system_app_glass_restart">Restart %1$s</string>
+    <string name="system_app_glass_restarting">Restarting %1$s…</string>
+    <string name="system_app_glass_restart_opened">The previous %1$s process has exited and the app was opened. Module loading has not been verified.</string>
+    <string name="system_app_glass_restart_denied">Could not stop %1$s. The restart listener is unavailable and root access was not obtained.</string>
+    <string name="system_app_glass_restart_unconfirmed">%1$s did not confirm exit before the timeout. Restart was not completed.</string>
+    <string name="system_app_glass_restart_failed">%1$s stopped, but could not be opened again.</string>
+    <string name="appstore_app_name">App Store</string>
+    <string name="music_app_name">Music</string>
+    <string name="notes_app_name">Atomic Notes</string>
+</resources>

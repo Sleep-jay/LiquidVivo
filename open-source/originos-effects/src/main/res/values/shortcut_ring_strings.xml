@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_ring_title">Lock screen shortcut glass backgrounds</string>
+    <string name="shortcut_ring_enabled">Enable glass backgrounds</string>
+    <string name="shortcut_ring_mirror">Mirror positions</string>
+    <string name="shortcut_ring_mirror_summary">Adjust either side to update both sliders: horizontal offsets are opposite and vertical offsets equal. Turn off to adjust independently.</string>
+    <string name="shortcut_ring_left_x">Left button horizontal</string>
+    <string name="shortcut_ring_left_y">Left button vertical</string>
+    <string name="shortcut_ring_right_x">Right button horizontal</string>
+    <string name="shortcut_ring_right_y">Right button vertical</string>
+    <string name="shortcut_ring_offset_summary">Move the system button, icon, touch target and glass background together; positive values move right/down, negative values left/up. Values use screen pixels.</string>
+    <string name="shortcut_glass_diameter">Glass background diameter</string>
+    <string name="shortcut_glass_diameter_summary">Resize both circular backgrounds together (32–96 dp). Icons stay centred; button positions and touch areas stay unchanged.</string>
+    <string name="shortcut_glass_blur">Glass background blur</string>
+    <string name="shortcut_glass_blur_summary">Adjust blur for both lock screen shortcut backgrounds (0–80 px). 0 keeps the background clear.</string>
+</resources>

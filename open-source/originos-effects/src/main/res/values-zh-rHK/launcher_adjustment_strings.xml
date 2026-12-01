@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_glass_uninstall">卸载确认弹窗液态玻璃</string>
+    <string name="launcher_blur_widget">小组件背景模糊</string>
+    <string name="launcher_blur_widget_summary">只调节小组件背景，长按拖动时同步生效；0 px 保持清透液态折射，增大后增加磨砂。拖动自动保存并即时生效。</string>
+    <string name="launcher_blur_uninstall">卸载确认弹窗模糊</string>
+    <string name="launcher_blur_uninstall_summary">只调节桌面卸载确认卡片；0 px 保持清透液态折射，增大后增加磨砂。独立于小组件和长按菜单。</string>
+</resources>

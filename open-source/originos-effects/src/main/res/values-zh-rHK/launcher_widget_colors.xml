@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_widget_bright_color">小组件浅色背景文字颜色</string>
+    <string name="launcher_widget_dark_color">小组件深色背景文字颜色</string>
+    <string name="launcher_widget_color_value">当前颜色：#%1$06X</string>
+    <string name="launcher_widget_color_reset">恢复默认颜色</string>
+    <string name="launcher_widget_auto_invert">桌面小组件自动反色</string>
+    <string name="launcher_widget_auto_invert_summary">开启时自动使用黑白，关闭时使用下方浅色和深色背景的自定义颜色。</string>
+    <string name="launcher_widget_foreground_threshold">桌面小组件反色阈值</string>
+    <string name="launcher_widget_foreground_threshold_summary">调高后更容易使用浅色背景对应的前景色，默认 50%。</string>
+</resources>

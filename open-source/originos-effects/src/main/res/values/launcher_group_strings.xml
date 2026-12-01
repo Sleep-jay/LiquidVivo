@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hiboard_scene_blur">Minus One background blur</string>
+    <string name="hiboard_scene_blur_summary">Adjust the full-screen background behind Minus One. 0% disables blur, 100% keeps the system strength. Search and card blur remain independent.</string>
+    <string name="hiboard_scope_enable">Enable Minus One adaptation</string>
+    <string name="hiboard_scope_required">Minus One is not in the module scope. Add it before the search and card effects can work.</string>
+    <string name="hiboard_scope_added">Minus One added. Reload the module or restart Minus One to apply.</string>
+    <string name="launcher_group_home">Folders, Dock and Home search</string>
+    <string name="launcher_group_long_press">Long-press menus</string>
+    <string name="launcher_group_widgets">Home widgets</string>
+    <string name="launcher_group_uninstall">Uninstall confirmation</string>
+    <string name="launcher_group_hiboard_search">Minus One search</string>
+    <string name="launcher_group_hiboard_cards">Minus One cards</string>
+    <string name="launcher_group_recents">Recent apps</string>
+</resources>

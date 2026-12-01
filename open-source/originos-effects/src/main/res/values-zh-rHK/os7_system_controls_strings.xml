@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="os7_volume_fill_light_title">音量滑桿填充顏色（淺色）</string>
+    <string name="os7_volume_fill_dark_title">音量滑桿填充顏色（深色）</string>
+    <string name="os7_volume_fill_native">使用系統顏色</string>
+    <string name="os7_recents_clear_hidden">隱藏最近使用應用程式的清除按鈕</string>
+    <string name="os7_recents_clear_hidden_summary">隱藏最近使用應用程式畫面底部的 × 按鈕。</string>
+</resources>

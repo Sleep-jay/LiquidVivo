@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_hiboard_search_summary">只调节负一屏顶部搜索栏，保留搜索与扫码操作；独立于桌面搜索。</string>
+    <string name="hiboard_glass_search">负一屏搜索栏液态玻璃</string>
+    <string name="hiboard_glass_cards">负一屏卡片液态玻璃</string>
+    <string name="hiboard_glass_cards_summary">包括推荐卡片与新添加的小组件，保留文字和图标；独立于桌面小组件。</string>
+    <string name="hiboard_search_blur">负一屏搜索栏模糊</string>
+    <string name="hiboard_cards_blur">负一屏卡片模糊</string>
+    <string name="hiboard_blur_summary">0 px 保持清透液态折射，增大后增加磨砂；拖动自动保存并即时生效，独立于其他桌面模糊调节。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blur_backdrop_unified_title">Use one background blur setting</string>
+    <string name="blur_backdrop_unified_summary">On: adjust both centers together. Off: adjust notification and control center blur separately.</string>
+    <string name="blur_notification_backdrop_title">Notification center background blur</string>
+    <string name="blur_control_backdrop_title">Control center background blur</string>
+</resources>

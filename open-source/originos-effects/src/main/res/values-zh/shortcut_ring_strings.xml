@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_ring_title">锁屏快捷按钮圆形玻璃底板</string>
+    <string name="shortcut_ring_enabled">启用玻璃底板</string>
+    <string name="shortcut_ring_mirror">镜像同步位置</string>
+    <string name="shortcut_ring_mirror_summary">调节任意一侧，两侧滑条同步：横向相反、纵向相同。关闭后独立调节。</string>
+    <string name="shortcut_ring_left_x">左按钮左右偏移</string>
+    <string name="shortcut_ring_left_y">左按钮上下偏移</string>
+    <string name="shortcut_ring_right_x">右按钮左右偏移</string>
+    <string name="shortcut_ring_right_y">右按钮上下偏移</string>
+    <string name="shortcut_ring_offset_summary">系统按钮、图标、点击区域及玻璃底板一起移动；正值向右或向下，负值向左或向上。单位为屏幕像素。</string>
+    <string name="shortcut_glass_diameter">玻璃底板直径</string>
+    <string name="shortcut_glass_diameter_summary">同时调节左右圆形底板大小（32–96 dp）；图标保持居中，按钮位置和点击区域不变。</string>
+    <string name="shortcut_glass_blur">玻璃底板背景模糊</string>
+    <string name="shortcut_glass_blur_summary">同时调节左右锁屏快捷按钮的背景模糊（0–80 px），0 为清晰背景。</string>
+</resources>

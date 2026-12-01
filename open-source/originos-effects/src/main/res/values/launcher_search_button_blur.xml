@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_blur_search_button">Home search button background blur</string>
+    <string name="launcher_blur_search_button_summary">0 px turns off frosting. Uses the launcher card blur until you adjust it.</string>
+</resources>

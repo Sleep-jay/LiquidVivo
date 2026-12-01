@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_blur_search_button">桌面搜索按钮背景模糊</string>
+    <string name="launcher_blur_search_button_summary">0 px 关闭磨砂。首次调整前沿用桌面卡片的模糊度。</string>
+</resources>

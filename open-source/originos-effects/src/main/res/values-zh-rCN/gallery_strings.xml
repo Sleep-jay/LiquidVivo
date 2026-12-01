@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_transparency">底栏透明度</string>
+    <string name="gallery_transparency_summary" formatted="false">0% 为实色染色，100% 去除染色；图标和选中水滴保持可见。松手后生效。</string>
+    <string name="gallery_blur">背景模糊</string>
+    <string name="gallery_blur_summary">0 dp 保留清晰背景，与透明度独立调节，松手后生效。</string>
+    <string name="gallery_percent_value">%1$s · %2$d%%</string>
+    <string name="gallery_dp_value">%1$s · %2$d dp</string>
+    <string name="gallery_material_save_failed">玻璃外观保存失败，请检查框架连接。</string>
+    <string name="gallery_restart">重启相册</string>
+    <string name="gallery_restarting">正在重启相册…</string>
+    <string name="gallery_restart_opened">旧相册进程已退出并已重新打开，模块加载情况尚未确认。</string>
+    <string name="gallery_restart_no_permission">无法关闭相册：相册重启监听不可用，且未取得 root 权限。</string>
+    <string name="gallery_restart_unconfirmed">未能在超时前确认相册退出，重启未完成。</string>
+    <string name="gallery_restart_open_failed">相册已关闭，但重新打开失败。</string>
+    <string name="system_apps_title">系统app</string>
+    <string name="gallery_liquid_bar_title">相册液态底栏</string>
+    <string name="gallery_scope_needed">开启并在框架中允许相册作用域，才能加载液态底栏。</string>
+    <string name="gallery_scope_ready">相册作用域已开启，彻底关闭相册后重新打开，以加载当前模块。</string>
+    <string name="gallery_open">打开相册</string>
+    <string name="gallery_app_name">相册</string>
+    <string name="gallery_app_feature">照片、相册、推荐与搜索悬浮液态底栏</string>
+    <string name="gallery_vertical_offset">底栏距底部高度</string>
+    <string name="gallery_vertical_offset_summary">0 dp 保持默认位置；调大向上移动，调小向下移动。不改变底栏本身的厚度，松手后生效。</string>
+</resources>

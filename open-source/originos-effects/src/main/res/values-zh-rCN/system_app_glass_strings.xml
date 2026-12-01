@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filemanager_app_name">文件管理</string>
+    <string name="contacts_app_name">电话与联系人</string>
+    <string name="system_app_glass_feature">跟随应用主题色的悬浮液态底栏，可自定义上下位置</string>
+    <string name="system_app_glass_title">%1$s液态底栏</string>
+    <string name="system_app_glass_scope_ready">%1$s作用域已开启，完全关闭并重新打开应用后加载当前模块。</string>
+    <string name="system_app_glass_scope_needed">开启框架中的%1$s作用域后加载液态底栏。</string>
+    <string name="system_app_glass_open">打开%1$s</string>
+    <string name="system_app_glass_restart">重启%1$s</string>
+    <string name="system_app_glass_restarting">正在重启%1$s…</string>
+    <string name="system_app_glass_restart_opened">已确认旧%1$s进程退出并重新打开，尚未验证模块是否加载。</string>
+    <string name="system_app_glass_restart_denied">无法停止%1$s：重启监听不可用，且未取得 Root 权限。</string>
+    <string name="system_app_glass_restart_unconfirmed">超时前未确认%1$s退出，未完成重启。</string>
+    <string name="system_app_glass_restart_failed">%1$s已停止，但重新打开失败。</string>
+    <string name="appstore_app_name">应用商店</string>
+    <string name="music_app_name">音乐</string>
+    <string name="notes_app_name">原子笔记</string>
+</resources>

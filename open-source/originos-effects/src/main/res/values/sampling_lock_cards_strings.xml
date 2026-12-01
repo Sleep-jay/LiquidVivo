@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sampling_lockscreen_cards_summary">Controls liquid glass and spatial precision for lock-screen notification popups and the music playback card. Other notification and music surfaces keep their own settings.</string>
+</resources>

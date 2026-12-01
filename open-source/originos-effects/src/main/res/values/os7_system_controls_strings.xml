@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="os7_volume_fill_light_title">Volume slider fill (light mode)</string>
+    <string name="os7_volume_fill_dark_title">Volume slider fill (dark mode)</string>
+    <string name="os7_volume_fill_native">Use system color</string>
+    <string name="os7_recents_clear_hidden">Hide Recents clear button</string>
+    <string name="os7_recents_clear_hidden_summary">Hide the × button at the bottom of Recents.</string>
+</resources>

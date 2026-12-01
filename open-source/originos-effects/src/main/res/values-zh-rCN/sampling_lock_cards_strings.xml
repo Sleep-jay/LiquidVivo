@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sampling_lockscreen_cards_summary">控制锁屏消息弹窗和音乐播放卡片的液态效果及采样精度；其他场景的通知和音乐卡片仍使用各自设置。</string>
+</resources>

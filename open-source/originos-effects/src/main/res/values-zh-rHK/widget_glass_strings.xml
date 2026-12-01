@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_glass_widgets">磨砂小组件液态玻璃</string>
+    <string name="launcher_glass_widgets_summary">适配桌面小组件背景，保留文字和图标；模糊独立调节，采样沿用桌面文件夹。</string>
+</resources>

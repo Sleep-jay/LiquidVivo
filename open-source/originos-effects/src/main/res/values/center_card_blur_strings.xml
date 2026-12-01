@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blur_card_unified_title">Use one card glass blur setting</string>
+    <string name="blur_card_unified_summary">Adjusts card glass separately from the full-screen background. Turn off to adjust each center separately.</string>
+    <string name="blur_card_shared_title">Notification &amp; control center card glass blur</string>
+    <string name="blur_card_notification_title">Notification center card glass blur</string>
+    <string name="blur_card_control_title">Control center card glass blur</string>
+</resources>

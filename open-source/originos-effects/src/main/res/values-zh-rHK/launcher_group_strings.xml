@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hiboard_scene_blur">負一屏背景模糊</string>
+    <string name="hiboard_scene_blur_summary">調節負一屏後方的全屏背景；0% 關閉模糊，100% 保持系統強度。獨立於搜尋欄與卡片模糊，拖動即時儲存。</string>
+    <string name="hiboard_scope_enable">啟用負一屏適配</string>
+    <string name="hiboard_scope_required">負一屏尚未加入模組作用範圍，加入後搜尋欄和卡片效果才能生效。</string>
+    <string name="hiboard_scope_added">已加入負一屏，請重新載入模組或重新啟動負一屏後生效。</string>
+    <string name="launcher_group_home">文件夹、Dock 与桌面搜索</string>
+    <string name="launcher_group_long_press">长按菜单</string>
+    <string name="launcher_group_widgets">桌面小组件</string>
+    <string name="launcher_group_uninstall">卸载确认弹窗</string>
+    <string name="launcher_group_hiboard_search">负一屏搜索栏</string>
+    <string name="launcher_group_hiboard_cards">负一屏卡片</string>
+    <string name="launcher_group_recents">最近任务</string>
+    <string name="restart_systemui_dialog_body1">仅重载已授权、正在运行且在当前系统有适配功能的界面进程。OriginOS 6 的设置及其子进程保持运行。系统界面会自动恢复，其他面板需重新打开；未运行的目标在下次启动时加载新版。</string>
+    <string name="reload_settings_kept">当前系统无需适配，保留进程运行</string>
+</resources>

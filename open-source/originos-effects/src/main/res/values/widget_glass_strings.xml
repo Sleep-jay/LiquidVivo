@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_glass_widgets">Frosted widget glass</string>
+    <string name="launcher_glass_widgets_summary">Apply liquid glass to Home widget backgrounds. Keep text and icons. Independent widget blur; folder sampling settings.</string>
+</resources>

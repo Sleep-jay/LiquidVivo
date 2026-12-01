@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="os7_volume_fill_light_title">音量滑条填充颜色（浅色）</string>
+    <string name="os7_volume_fill_dark_title">音量滑条填充颜色（深色）</string>
+    <string name="os7_volume_fill_native">使用系统颜色</string>
+    <string name="os7_recents_clear_hidden">隐藏最近任务清除按钮</string>
+    <string name="os7_recents_clear_hidden_summary">隐藏最近任务底部的 × 按钮。</string>
+</resources>

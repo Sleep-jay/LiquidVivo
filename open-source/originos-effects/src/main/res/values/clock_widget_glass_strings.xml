@@ -1,0 +1,14 @@
+<resources>
+    <string name="clock_widget_glass_title">Lock screen widgets</string>
+    <string name="clock_widget_master">Lock screen widget glass</string>
+    <string name="clock_widget_master_summary">Controls glass on lock screen widgets.</string>
+    <string name="clock_widget_clock">Liquid glass lock clock</string>
+    <string name="clock_widget_clock_summary">Clock glyph refraction and highlights follow the lock screen master. Always-on display and unknown layouts stay native.</string>
+    <string name="clock_widget_clock_transparency">Clock transparency</string>
+    <string name="clock_widget_transparency_summary">Higher values reduce background frost and tint. Edge refraction and highlights stay at full strength (0–90%).</string>
+    <string name="clock_widget_widget_transparency">Lock screen widget transparency</string>
+    <string name="clock_widget_widget_transparency_summary">Controls background frost and tint only. Edge refraction and highlights keep their strength; icons, rings and text stay native (0–90%).</string>
+    <string name="clock_widget_widgets">Liquid glass lock screen widgets</string>
+    <string name="lock_widget_bright_color">Foreground on light backgrounds</string>
+    <string name="lock_widget_dark_color">Foreground on dark backgrounds</string>
+</resources>
