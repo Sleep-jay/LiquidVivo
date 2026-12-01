@@ -36,11 +36,21 @@ LiquidVivo 是面向 **vivo / iQOO 的 OriginOS 5、6、7** 的 LSPosed 模块�
 
 | 内容 | 版本与范围 | 许可证 |
 | --- | --- | --- |
-| [早期 App 源码](https://github.com/Sleep-jay/LiquidVivo/tree/v1.7.5/LiquidVivo) | **1.7.5（51）**，包含早期管理器与 SystemUI 模糊功能。 | [MIT](LICENSE) |
-| [独立液态玻璃渲染库](https://github.com/Sleep-jay/LiquidVivo/tree/codex/liquidvivo-open-source/open-source/glass-renderer) | 来自 **2.3.119（994）** 工作区，包含背景采样、模糊、透镜、色散和边缘高光，可独立构建 Android AAR。 | MIT，保留上游声明 |
+| [早期 App 源码](https://github.com/Sleep-jay/LiquidVivo/tree/v1.7.5/LiquidVivo) | **1.7.5（51）**，包含早期管理器与 SystemUI 模糊功能。 | [MIT（历史标签）](https://github.com/Sleep-jay/LiquidVivo/blob/v1.7.5/LICENSE) |
+| [独立液态玻璃渲染库](https://github.com/Sleep-jay/LiquidVivo/tree/codex/liquidvivo-open-source/open-source/glass-renderer) | 来自 **2.3.119（994）** 工作区，包含背景采样、模糊、透镜、色散和边缘高光，可独立构建 Android AAR。 | GPL-3.0，保留上游 MIT 声明 |
 | [OriginOS 液态玻璃适配](https://github.com/Sleep-jay/LiquidVivo/tree/codex/liquidvivo-open-source/open-source/originos-effects) | 来自 **2.3.119（994）** 工作区，包含控制中心、通知中心、锁屏、桌面和部分系统应用的适配源码，以及部分设置资源。 | GPL-3.0，保留各上游声明 |
 
 安装包和每版更新说明见 [GitHub Releases](https://github.com/Sleep-jay/LiquidVivo/releases)。渲染库和 OriginOS 适配源码可通过上表按目录浏览，版本和许可证也列在表中。
+
+## 许可证
+
+Copyright (c) 2026 Sleep-jay.
+
+本项目当前公开源码中的 LiquidVivo 自有代码按 [GNU General Public License v3.0](LICENSE)（GPL-3.0-only）发布。第三方代码的版权及许可声明见对应文件和目录。
+
+如果你基于受 GPL-3.0 覆盖的代码修改或制作衍生版本，并向他人分发，请保留版权及许可声明，按 GPL-3.0 分发受许可约束的衍生作品，并按许可证要求提供该版本的对应源码。私人修改可以自行保留，独立实现同类效果也可以自行选择许可。
+
+此前按 [MIT](licenses/MIT-legacy.txt) 发布的版本，其既有授权仍然有效。
 
 ## 赞助
 
