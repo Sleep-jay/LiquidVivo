@@ -1,115 +1,61 @@
 # LiquidVivo
 
-LiquidVivo 是一个面向 vivo OriginOS 的 libxposed 模块和配套管理器。当前版本专注于 System UI 的模糊、透明度和液态玻璃效果调节。
+LiquidVivo 是面向 **vivo / iQOO 的 OriginOS 5、6、7** 的 LSPosed 模块与配套管理器。它把液态玻璃、磨砂、透明度和描边调节带到系统界面、桌面和部分系统应用。你可以按场景单独设置效果。
 
-## 当前版本
+[下载 APK](https://github.com/Sleep-jay/LiquidVivo/releases/latest) · [更新日志](https://github.com/Sleep-jay/LiquidVivo/releases) · [公开源码](#公开源码) · [问题反馈](https://github.com/Sleep-jay/LiquidVivo/issues) · [Telegram](https://t.me/LiquidVivo)
 
-- 版本：`1.7.4`
-- versionCode：`50`
-- applicationId：`com.LiquidVivo`
-- libxposed API：`102`
-- 最低 Android 版本：Android 9（API 28）
-- 适配目标：OriginOS 6 / SystemUI 16.0.7.x
+## 系统适配
 
-## 当前功能
+| 系统 | 适配内容举例 |
+| --- | --- |
+| **OriginOS 5** | 控制中心、通知卡片、锁屏和音量面板的模糊与玻璃效果，包含对较早的系统界面和插件的适配。 |
+| **OriginOS 6** | 控制中心、通知中心、锁屏和原子岛的材质调节，以及桌面文件夹、Dock、小组件等场景。 |
+| **OriginOS 7** | 适配系统原生液态玻璃，覆盖控制中心、通知中心、音量面板、锁屏、桌面、搜索、负一屏和最近任务等场景。 |
 
-### System UI 模糊控制
+具体选项和效果随设备型号、ROM 与系统组件版本而异。安装后可以在管理器中查看当前环境、模块连接状态和作用域。
 
-模块覆盖以下进程和界面组件：
+## 功能
 
-- `com.android.systemui`
-- `com.vivo.systemuiplugin`
-- `com.vivo.upslide`
-- `com.vivo.card`
+- **系统界面** · 调整控制中心、通知中心、锁屏卡片、音量面板和系统弹窗。按场景提供模糊半径、透明度、折射、描边或颜色选项。
+- **桌面和系统页面** · 调整文件夹、Dock、搜索按钮、小组件、负一屏、全局搜索、桌面长按弹窗和最近任务的材质，具体选项随系统版本提供。
+- **锁屏** · 对时钟、小组件、底部快捷键、通知卡片和 PIN 键盘提供相应的玻璃适配。
+- **系统应用** · 在支持的版本上，可调节相册、时钟、文件管理和联系人的部分底栏样式。
+- **原子岛与状态栏** · 正式 APK 提供原子岛材质调节，通知上岛和状态栏自定义等功能按赞助权益开放。
+- **管理器** · 查看框架连接、管理作用域、导出诊断，并可设置明暗主题、Monet 配色和界面缩放。
 
-管理器中可以分别调整：
+## 安装与使用
 
-- 通知栏 / 控制中心
-- 音量面板
-- 锁屏和锁屏通知卡片
-- 系统弹窗
-- 原子岛胶囊及展开态
-- 其他系统模糊材质
-- 模糊半径、透明度和液态玻璃参数
+1. 从 [GitHub Releases](https://github.com/Sleep-jay/LiquidVivo/releases/latest) 的 **Assets** 下载以 `.apk` 结尾的安装包。
+2. 在 LSPosed 中启用 LiquidVivo。模块使用 **libxposed API 102**。
+3. 打开 LiquidVivo，在首页检查框架连接并按提示同步或授权作用域。
+4. 在「界面」中进入对应场景调节材质。部分设置会在重新打开场景或宿主重载后生效。
 
-每个场景独立保存设置，修改后重新展开对应界面即可看到效果。模块也提供 System UI 重启入口，用于在无需重启手机的情况下重新注入 Hook。
+反馈问题时，建议附上 **机型、OriginOS 版本、LiquidVivo 版本、问题场景和复现步骤**，并按需从 App 导出诊断。[提交 Issue](https://github.com/Sleep-jay/LiquidVivo/issues/new)
 
-## 管理器功能
+## 公开源码
 
-- 查看 libxposed / LSPosed 连接状态
-- 申请和撤销模块作用域
-- 查看目标进程适配状态
-- 管理 System UI Hook 开关
-- 明暗主题、Monet 配色和界面缩放
-- 查看模块版本、设备信息和调试日志
+| 内容 | 版本与范围 | 许可证 |
+| --- | --- | --- |
+| [早期 App 源码](https://github.com/Sleep-jay/LiquidVivo/tree/v1.7.5/LiquidVivo) | **1.7.5（51）**，包含早期管理器与 SystemUI 模糊功能。 | [MIT（历史标签）](https://github.com/Sleep-jay/LiquidVivo/blob/v1.7.5/LICENSE) |
+| [独立液态玻璃渲染库](https://github.com/Sleep-jay/LiquidVivo/tree/codex/liquidvivo-open-source/open-source/glass-renderer) | 来自 **2.3.119（994）** 工作区，包含背景采样、模糊、透镜、色散和边缘高光，可独立构建 Android AAR。 | GPL-3.0，保留上游 MIT 声明 |
+| [OriginOS 液态玻璃适配](https://github.com/Sleep-jay/LiquidVivo/tree/codex/liquidvivo-open-source/open-source/originos-effects) | 来自 **2.3.119（994）** 工作区，包含控制中心、通知中心、锁屏、桌面和部分系统应用的适配源码，以及部分设置资源。 | GPL-3.0，保留各上游声明 |
 
-## 项目结构
+安装包和每版更新说明见 [GitHub Releases](https://github.com/Sleep-jay/LiquidVivo/releases)。渲染库和 OriginOS 适配源码可通过上表按目录浏览，版本和许可证也列在表中。
 
-```text
-LiquidVivo/
-├── app/
-│   └── src/main/java/com/LiquidVivo/
-│       ├── ui/                 管理器界面与设置页
-│       └── xposed/             libxposed 入口、作用域和 Hook 实现
-├── version.properties          版本名与 versionCode
-├── build.gradle.kts            根构建配置
-└── settings.gradle.kts         项目配置
-```
+## 许可证
 
-主要 Hook 实现位于：
+Copyright (c) 2026 Sleep-jay.
 
-```text
-app/src/main/java/com/LiquidVivo/xposed/hooks/systemui/
-```
+本项目当前公开源码中的 LiquidVivo 自有代码按 [GNU General Public License v3.0](LICENSE)（GPL-3.0-only）发布。第三方代码的版权及许可声明见对应文件和目录。
 
-## 构建
+如果你基于受 GPL-3.0 覆盖的代码修改或制作衍生版本，并向他人分发，请保留版权及许可声明，按 GPL-3.0 分发受许可约束的衍生作品，并按许可证要求提供该版本的对应源码。私人修改可以自行保留，独立实现同类效果也可以自行选择许可。
 
-Windows PowerShell：
+此前按 [MIT](licenses/MIT-legacy.txt) 发布的版本，其既有授权仍然有效。
 
-```powershell
-cd LiquidVivo
-./gradlew.bat :app:assembleDebug --no-daemon
-```
+## 赞助
 
-Debug APK 输出目录：
-
-```text
-app/build/outputs/apk/debug/
-```
-
-Release 构建需要在本地配置签名参数：
-
-```text
-KEYSTORE_FILE
-KEYSTORE_PASSWORD
-KEY_ALIAS
-KEY_PASSWORD
-```
-
-签名文件、密码、构建缓存、日志和 APK 产物不会提交到仓库。
-
-## 安装与启用
-
-1. 构建并安装 APK。
-2. 在 LSPosed 中启用 LiquidVivo 模块。
-3. 为 System UI、vivo System UI Plugin、侧边栏和内容卡片授予作用域。
-4. 打开 LiquidVivo，在 System UI 页面调整模糊和液态玻璃参数。
-5. 如需立即重新注入，使用管理器中的 System UI 重启按钮。
-
-## 发布记录
-
-参见 [`RELEASE_NOTES.md`](RELEASE_NOTES.md)。
-
-## 赞助与建议
-
-如果 LiquidVivo 对你有帮助，欢迎通过下面的二维码赞助。赞助将用于设备测试、功能建议验证和加速后续开发。
+如果 LiquidVivo 对你有帮助，欢迎支持后续的设备测试、问题修复和功能开发。
 
 | 支付宝 | 微信支付 |
 | --- | --- |
 | ![支付宝赞助二维码](docs/sponsor/alipay.jpg) | ![微信支付赞助二维码](docs/sponsor/wechat.jpg) |
-
-功能建议和问题反馈可以提交到 [GitHub Issues](https://github.com/Sleep-jay/LiquidVivo/issues)。
-
-## 许可证
-
-本项目使用 [MIT License](LICENSE) 开源。
